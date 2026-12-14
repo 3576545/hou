@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Student1Test1 {
+
     static void main() {
         ArrayList<Student1> list = new ArrayList<>();
         loop:while(true)  {

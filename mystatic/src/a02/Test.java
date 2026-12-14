@@ -2,7 +2,6 @@ package a02;
 
 import java.util.ArrayList;
 import java.util.Scanner;
-
 public class Test {
     static void main() {
         ArrayList<Student> list = new ArrayList<>();
